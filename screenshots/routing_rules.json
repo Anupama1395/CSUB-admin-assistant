@@ -1,0 +1,9 @@
+{
+  "background_check": "HR Background Check Coordinator",
+  "payroll": "Payroll Office",
+  "grant_funded": "Assigned Grant Analyst / AVP GRASP",
+  "foundation_funded": "Foundation Office",
+  "individual_decision": "NSME Dean's Office",
+  "legal_or_policy_exception": "NSME Dean's Office",
+  "default": "NSME Dean's Office"
+}

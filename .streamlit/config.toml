@@ -1,0 +1,24 @@
+[theme]
+# Mirrors the tokens in ui/theme.py so Streamlit's native widgets
+# (chat, buttons, selectbox, charts) blend with the custom components.
+primaryColor = "#4F46E5"
+backgroundColor = "#F1F5F9"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+font = "sans serif"
+
+[server]
+headless = true
+# Disable the source-file watcher. It otherwise walks every submodule of
+# transformers (pulled in by sentence-transformers) to enable hot-reload,
+# and the computer-vision image processors that import torchvision (not
+# installed, and not needed here) flood the logs with ModuleNotFoundError
+# warnings on every run. Turning the watcher off silences that noise.
+# Trade-off: edits no longer auto-reload — stop and re-run to pick them up.
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

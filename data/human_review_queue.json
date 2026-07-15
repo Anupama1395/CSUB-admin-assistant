@@ -1,0 +1,56 @@
+[
+  {
+    "ticket_id": "ticket-1",
+    "question": "Can this specific student start before the background check clears?",
+    "classification": "needs_human_review",
+    "reason": "Question may require staff judgment or an individual employment decision.",
+    "risk_flags": [
+      "individual_decision",
+      "sensitive_or_high_risk"
+    ],
+    "retrieved_sources": [],
+    "status": "approved",
+    "assigned_office": "PLACEHOLDER_APPROVED_OFFICE",
+    "assigned_reviewer": "PLACEHOLDER_APPROVED_STAFF_CONTACT",
+    "created_at": "2026-07-15T04:12:58.025027Z",
+    "reviewer_response": "",
+    "reviewed_by": "",
+    "resolved_at": "2026-07-15T05:17:56.827128Z"
+  },
+  {
+    "ticket_id": "ticket-2",
+    "question": "Can this specific student start before the background check clears?",
+    "classification": "needs_human_review",
+    "reason": "Question may require staff judgment or an individual employment decision.",
+    "risk_flags": [
+      "individual_decision",
+      "sensitive_or_high_risk"
+    ],
+    "retrieved_sources": [],
+    "status": "approved",
+    "assigned_office": "HR Background Check Coordinator",
+    "assigned_reviewer": "PLACEHOLDER_APPROVED_STAFF_CONTACT",
+    "reviewer_response": "",
+    "reviewed_by": "",
+    "created_at": "2026-07-15T04:33:27.525194Z",
+    "resolved_at": "2026-07-15T05:17:59.222612Z"
+  },
+  {
+    "ticket_id": "ticket-3",
+    "question": "Can this specific student start before the background check clears?",
+    "classification": "needs_human_review",
+    "reason": "Question may require staff judgment or an individual employment decision.",
+    "risk_flags": [
+      "individual_decision",
+      "sensitive_or_high_risk"
+    ],
+    "retrieved_sources": [],
+    "status": "revised",
+    "assigned_office": "HR Background Check Coordinator",
+    "assigned_reviewer": "PLACEHOLDER_APPROVED_STAFF_CONTACT",
+    "reviewer_response": "",
+    "reviewed_by": "",
+    "created_at": "2026-07-15T05:14:11.123692Z",
+    "resolved_at": "2026-07-15T05:18:11.023807Z"
+  }
+]
